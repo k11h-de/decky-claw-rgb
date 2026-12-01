@@ -1,0 +1,11 @@
+{
+  "name": "Claw RGB",
+  "author": "Claw RGB contributors",
+  "flags": ["_root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["rgb", "msi", "claw", "root"],
+    "description": "Set the RGB lights of the MSI Claw (stick rings and ABXY): the same effects MSI Center M offers on Windows.",
+    "image": ""
+  }
+}

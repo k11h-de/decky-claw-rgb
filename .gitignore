@@ -1,0 +1,14 @@
+# build output
+/target/
+/dist/
+/decky/node_modules/
+/decky/dist/
+__pycache__/
+.DS_Store
+
+# local only: the build tool's own notes and checks, device data, screenshots, binaries
+/README.md
+/mechanics.json
+/diag.txt
+/shots/
+/steamos/claw-licht
