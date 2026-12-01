@@ -80,6 +80,8 @@ effect byte isn't 9, the active index isn't 0–3 or the keyframe count isn't 1�
 - Light address by firmware, same rule as hid-msi `claw_features_supported`:
   firmware 1.66+, 2.17+ and 3.x use 0x024A (= 586, MSI Center M's layout); older firmware uses 0x01FA.
   Firmware 0314 → 586.
+- Confirmed on that device: with these rules (no read-back under hid-msi, address 586) the lights change,
+  both from the command line and from the Decky plugin.
 - Save to flash (0x22) is sent once and never repeated. hid-msi notes that the controller confirms it only
   after the USB transfer and doesn't wait for the confirmation.
 

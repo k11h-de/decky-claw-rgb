@@ -10,8 +10,9 @@ Effects: Off · Steady · Breathing · Colour cycle · Wave (clockwise / counter
 (colour shows the controller mode). Each one is available as MSI's rainbow preset or with your own colours. You can also set
 speed and brightness, and save to the controller so the setting survives reboots and Windows.
 
-Developed against a Claw A8 (controller firmware 0314) on SteamOS 3.11. Other Claw models with the same
-controller (USB `0DB0:1901` / `0DB0:1902`) should work; reports welcome.
+**Tested:** Claw A8 (controller firmware 0314), SteamOS 3.11 with the `hid-msi` kernel driver: the Decky plugin
+installs and the lights change. Other Claw models with the same controller (USB `0DB0:1901` / `0DB0:1902`)
+should work; reports welcome (the plugin's **Write diagnosis** button helps).
 
 > Not affiliated with or endorsed by MSI. "MSI", "Claw" and "Mystic Light" are trademarks of
 > Micro-Star International, named only to say which hardware this is for. No MSI code or files are included.
