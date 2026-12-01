@@ -19,9 +19,11 @@ controller (USB `0DB0:1901` / `0DB0:1902`) should work; reports welcome.
 ## Install the Decky plugin
 
 1. Install [Decky Loader](https://decky.xyz) if you haven't.
-2. Download `claw-rgb-<version>.zip` from the [Releases](../../releases).
-3. Decky → Settings → General → enable **Developer mode**, then Developer → **Install Plugin from ZIP**
-   and pick the file. (Or serve it from a URL and use "Install Plugin from URL".)
+2. Decky → Settings → General → enable **Developer mode**.
+3. Either Developer → **Install Plugin from URL** with
+   `https://github.com/k11h-de/decky-claw-rgb/releases/latest/download/claw-rgb-0.2.0.zip`,
+   or download the ZIP from the [Releases](https://github.com/k11h-de/decky-claw-rgb/releases) and use
+   **Install Plugin from ZIP**.
 4. Open the quick access menu (`…`), choose **Claw RGB**.
 
 The plugin's backend runs as root (Decky flag `_root`), so no udev rule or password is needed.
