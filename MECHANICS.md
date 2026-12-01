@@ -122,4 +122,7 @@ Defaults: Rainbow, speed Medium, direction Clockwise.
 
 - Time per keyframe in the window's preview: 0.25 s + (20 − speed) × 0.12 s, fading between keyframes.
   The real timing runs in the controller's firmware, which isn't in MSI's code.
-- Brightness 1–99: MSI never sends these; the slider offers them, untested on the device.
+## Beyond MSI (confirmed on the device)
+
+- Brightness 1–99: MSI never sends these values, but the controller dims in steps. This was confirmed on a
+  Claw A8 (firmware 0314) with the Decky plugin's slider (steps of 10).

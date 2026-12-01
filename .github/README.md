@@ -9,6 +9,7 @@ on **SteamOS / Linux**: the same effects MSI Center M offers on Windows.
 Effects: Off · Steady · Breathing · Colour cycle · Wave (clockwise / counter-clockwise) · Info mode
 (colour shows the controller mode). Each one is available as MSI's rainbow preset or with your own colours. You can also set
 speed and brightness, and save to the controller so the setting survives reboots and Windows.
+Brightness works in steps from 0 to 100, finer than MSI Center M's on/off.
 
 **Tested:** Claw A8 (controller firmware 0314), SteamOS 3.11 with the `hid-msi` kernel driver: the Decky plugin
 installs and the lights change. Other Claw models with the same controller (USB `0DB0:1901` / `0DB0:1902`)
